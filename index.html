@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>เที่ยวลำปาง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>เที่ยวลำปาง</h1>
+    <ul>
+        <li><a href="#about">เกี่ยวกับลำปาง</a></li>
+        <li><a href="#places">สถานที่ท่องเที่ยว</a></li>
+        <li><a href="#contact">ผู้จัดทำ</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h2>จังหวัดลำปาง</h2>
+    <p>เมืองรถม้า เสน่ห์ล้านนา</p>
+</header>
+
+<section id="about">
+    <h2>เกี่ยวกับจังหวัดลำปาง</h2>
+    <p>
+        ลำปางเป็นจังหวัดในภาคเหนือของประเทศไทย
+        มีเอกลักษณ์ด้านวัฒนธรรมล้านนา
+        รถม้า และวัดเก่าแก่จำนวนมาก
+    </p>
+</section>
+
+<section id="places">
+    <h2>สถานที่ท่องเที่ยวแนะนำ</h2>
+
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Wat_Phra_That_Lampang_Luang.jpg">
+        <h3>วัดพระธาตุลำปางหลวง</h3>
+        <p>วัดคู่บ้านคู่เมืองลำปาง</p>
+        <button onclick="showDetail('วัดพระธาตุลำปางหลวง เป็นวัดเก่าแก่สไตล์ล้านนา')">
+            ดูรายละเอียด
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Mae_Moh_Mine.jpg">
+        <h3>เหมืองแม่เมาะ</h3>
+        <p>แหล่งท่องเที่ยวเชิงเรียนรู้</p>
+        <button onclick="showDetail('เหมืองถ่านหินขนาดใหญ่ มีจุดชมวิวสวยงาม')">
+            ดูรายละเอียด
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Kad_Kong_Ta.jpg">
+        <h3>กาดกองต้า</h3>
+        <p>ถนนคนเดินสุดคลาสสิก</p>
+        <button onclick="showDetail('ถนนคนเดินริมแม่น้ำวัง มีของกินและของฝาก')">
+            ดูรายละเอียด
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Chae_Son_Waterfall.jpg">
+        <h3>อุทยานแห่งชาติแจ้ซ้อน</h3>
+        <p>น้ำพุร้อนและน้ำตก</p>
+        <button onclick="showDetail('แหล่งท่องเที่ยวธรรมชาติและบ่อน้ำพุร้อน')">
+            ดูรายละเอียด
+        </button>
+    </div>
+
+</section>
+
+<section id="contact">
+    <h2>ผู้จัดทำ</h2>
+    <p>ชื่อผู้จัดทำ: ...................</p>
+    <p>ชั้น / โรงเรียน: ...................</p>
+</section>
+
+<footer>
+    <p>เว็บไซต์นี้จัดทำเพื่อการศึกษา</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
